@@ -1,0 +1,23 @@
+[
+  {
+    "file": "rag-intro.md",
+    "title": "RAG 系统入门：从原理到实践",
+    "date": "2026-03-10",
+    "tags": ["AI", "RAG", "LLM"],
+    "excerpt": "检索增强生成（RAG）是当前 LLM 应用中最实用的技术方案之一，本文梳理其核心原理与工程要点。"
+  },
+  {
+    "file": "python-async.md",
+    "title": "Python 异步编程：asyncio 实用指南",
+    "date": "2026-02-20",
+    "tags": ["Python", "异步", "并发"],
+    "excerpt": "用 async/await 写出真正高效的 Python 服务，理解事件循环与协程调度。"
+  },
+  {
+    "file": "example-note.md",
+    "title": "示例笔记：Markdown 渲染效果测试",
+    "date": "2026-01-15",
+    "tags": ["示例", "Markdown"],
+    "excerpt": "展示标题、代码块、表格、引用等各类 Markdown 元素的渲染效果。"
+  }
+]

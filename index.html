@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>段忆冰 - 嵌入式软件开发</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== 导航栏 ===== -->
+  <header id="navbar">
+    <div class="nav-inner">
+      <a class="nav-logo" href="#">段忆冰</a>
+      <nav>
+        <a href="#about">关于我</a>
+        <a href="#projects">项目</a>
+        <a href="#notes">笔记</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Hero 区块 ===== -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting">你好，我是</p>
+      <h1 class="hero-name">段忆冰</h1>
+      <h2 class="hero-title">嵌入式软件开发</h2>
+      <p class="hero-desc">热爱在硬件与软件的边界处探索，专注于嵌入式系统与底层开发。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#projects">查看项目</a>
+        <a class="btn btn-outline" href="#contact">联系我</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ===== 关于我 ===== -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title fade-in">关于我</h2>
+      <div class="about-grid fade-in">
+        <div class="about-avatar">
+          <div class="avatar-placeholder">
+            <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="40" cy="30" r="18" fill="#6366f1" opacity="0.7"/>
+              <ellipse cx="40" cy="68" rx="28" ry="16" fill="#6366f1" opacity="0.4"/>
+            </svg>
+          </div>
+        </div>
+        <div class="about-text">
+          <p>
+            我是一名嵌入式软件开发工程师，热衷于在硬件与软件的交界处解决真实问题。
+            从裸机驱动到 RTOS 调度，喜欢把系统"跑起来"那一刻的确定感。
+          </p>
+          <p>
+            日常使用 C/C++ 进行开发，熟悉 ARM 架构、实时操作系统、外设驱动与通信协议等领域。
+            相信清晰的代码与严谨的调试习惯是可靠系统的基础。
+          </p>
+          <p>
+            INTP，喜欢拆解问题背后的本质逻辑，业余时间折腾各种硬件小玩意，偶尔写写技术笔记。
+          </p>
+          <div class="skill-tags">
+            <span class="tag">C / C++</span>
+            <span class="tag">ARM</span>
+            <span class="tag">RTOS</span>
+            <span class="tag">Linux</span>
+            <span class="tag">驱动开发</span>
+            <span class="tag">UART / SPI / I2C</span>
+            <span class="tag">调试 / JTAG</span>
+            <span class="tag">Python</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 项目作品集 ===== -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title fade-in">项目作品集</h2>
+      <div class="projects-grid" id="projects-grid">
+
+        <div class="project-card fade-in">
+          <div class="card-glow"></div>
+          <div class="card-header">
+            <span class="card-icon">🤖</span>
+            <div class="card-links">
+              <a href="https://github.com/crisdawn/project-1" target="_blank" rel="noopener" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>智能文档问答系统</h3>
+          <p>基于 RAG 架构的企业文档检索增强生成系统，支持多格式文档上传与语义搜索。</p>
+          <div class="card-tags">
+            <span class="tag">Python</span>
+            <span class="tag">LangChain</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">向量数据库</span>
+          </div>
+        </div>
+
+        <div class="project-card fade-in">
+          <div class="card-glow"></div>
+          <div class="card-header">
+            <span class="card-icon">⚡</span>
+            <div class="card-links">
+              <a href="https://github.com/crisdawn/project-2" target="_blank" rel="noopener" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>自动化数据处理管道</h3>
+          <p>面向数据科学团队的 ETL 工作流编排工具，支持可视化任务配置与实时监控。</p>
+          <div class="card-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Airflow</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">React</span>
+          </div>
+        </div>
+
+        <div class="project-card fade-in">
+          <div class="card-glow"></div>
+          <div class="card-header">
+            <span class="card-icon">🎯</span>
+            <div class="card-links">
+              <a href="https://github.com/crisdawn/project-3" target="_blank" rel="noopener" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3>个人主页模板</h3>
+          <p>纯静态个人主页，无需构建工具，支持 GitHub Pages 一键部署，含笔记系统。</p>
+          <div class="card-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Markdown</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 学习笔记 ===== -->
+  <section id="notes" class="section">
+    <div class="container">
+      <h2 class="section-title fade-in">学习笔记</h2>
+      <div class="notes-grid fade-in" id="notes-grid">
+        <div class="notes-loading">加载笔记中…</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 联系方式 ===== -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title fade-in">联系我</h2>
+      <p class="contact-desc fade-in">无论是技术探讨、合作机会还是闲聊，都欢迎联系我。</p>
+      <div class="contact-links fade-in">
+
+        <a class="contact-card" href="mailto:yibing08@outlook.com">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <span>邮件联系</span>
+          <small>yibing08@outlook.com</small>
+        </a>
+
+        <a class="contact-card" href="https://github.com/crisdawn" target="_blank" rel="noopener">
+          <div class="contact-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/>
+            </svg>
+          </div>
+          <span>GitHub</span>
+          <small>@crisdawn</small>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container">
+      <p>© 2026 段忆冰 · 用热情与代码构建的小小角落</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
